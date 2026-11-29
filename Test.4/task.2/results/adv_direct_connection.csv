@@ -1,0 +1,3 @@
+﻿model,params,best_epoch,dev_nll,test_nll,test_ppl
+FFNN_m2(无直连),18063,3,2.5150,2.1309,8.4224
+FFNN_direct,27358,2,2.6598,2.4103,11.1372

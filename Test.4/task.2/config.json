@@ -1,0 +1,59 @@
+{
+ "seed": 42,
+ "lr": 0.01,
+ "max_epochs": 100,
+ "grad_clip": 1.0,
+ "early_stop": {
+  "patience": 10,
+  "significant_improve": 0.0001
+ },
+ "data": {
+  "train": "data/train.txt",
+  "dev": "data/dev.csv",
+  "test": "data/test.csv",
+  "origin": "Test.3/实验3_统计语言模型/data",
+  "train_sentences": 72,
+  "vocab_out": 143,
+  "vocab_in": 144
+ },
+ "models": [
+  {
+   "tag": "FFNN_m2",
+   "kind": "ffnn",
+   "m": 2,
+   "d": 32,
+   "hidden": 64,
+   "params": 18063,
+   "best_epoch": 3,
+   "dev_nll": 2.514986
+  },
+  {
+   "tag": "RNN_h64",
+   "kind": "rnn",
+   "d": 32,
+   "hidden": 64,
+   "params": 20175,
+   "best_epoch": 4,
+   "dev_nll": 2.339205
+  },
+  {
+   "tag": "FFNN_m1",
+   "kind": "ffnn",
+   "m": 1,
+   "d": 32,
+   "hidden": 64,
+   "params": 16015,
+   "best_epoch": 15,
+   "dev_nll": 2.304896
+  }
+ ],
+ "selected": {
+  "tag": "RNN_h64",
+  "rule": "最低验证NLL; 1e-4容差内参数少者优先, 再取较早轮次"
+ },
+ "env": {
+  "python": "3.10.21",
+  "torch": "2.14.0+cpu",
+  "device": "cpu"
+ }
+}
