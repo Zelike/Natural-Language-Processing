@@ -226,3 +226,11 @@ desktop.ini
 ~$*.xlsx
 *.tmp
 *.csv.txt
+
+# Test.5 local drafts, build helpers, duplicate archives & runtime cache
+Test.5/.vscode/
+Test.5/build_report5.py
+Test.5/task2.zip
+Test.5/实验5最终上交/
+Test.5/task2/chroma_db/
+Test.5/task2/data/sessions.json

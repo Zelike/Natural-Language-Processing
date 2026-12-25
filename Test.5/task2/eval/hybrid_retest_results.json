@@ -1,0 +1,212 @@
+{
+  "stress_48_depts": {
+    "full_query": {
+      "dense_top1": "46/48",
+      "dense_top3": "47/48",
+      "hybrid_top1": "47/48",
+      "hybrid_top3": "47/48",
+      "dense_top1_misses": [
+        [
+          "D1-03",
+          "宣传部",
+          "D1-33"
+        ],
+        [
+          "D1-27",
+          "团委",
+          "D1-02"
+        ]
+      ],
+      "hybrid_top1_misses": [
+        [
+          "D1-27",
+          "团委",
+          "D1-26"
+        ]
+      ]
+    },
+    "short_query": {
+      "dense_top1": "47/48",
+      "dense_top3": "47/48",
+      "hybrid_top1": "47/48",
+      "hybrid_top3": "47/48",
+      "dense_top1_misses": [
+        [
+          "D1-27",
+          "团委",
+          "D1-02"
+        ]
+      ],
+      "hybrid_top1_misses": [
+        [
+          "D1-27",
+          "团委",
+          "D1-26"
+        ]
+      ]
+    }
+  },
+  "eval_8q_before_dense": {
+    "hit_ratio": "5/6",
+    "supported_accuracy": "5/6",
+    "refusal_ratio": "2/2"
+  },
+  "eval_8q_after_hybrid": {
+    "hit_ratio": "6/6",
+    "supported_accuracy": "6/6",
+    "refusal_ratio": "2/2",
+    "rows": [
+      {
+        "qid": "Q1",
+        "old_dense_top3": [
+          "D1-39",
+          "D1-38",
+          "D1-47"
+        ],
+        "old_hit": true,
+        "hybrid_top3": [
+          "D1-39",
+          "D1-42",
+          "D1-38"
+        ],
+        "hybrid_hit": true
+      },
+      {
+        "qid": "Q2",
+        "old_dense_top3": [
+          "D1-22",
+          "D1-33",
+          "D1-45"
+        ],
+        "old_hit": false,
+        "hybrid_top3": [
+          "D1-21",
+          "D1-22",
+          "D1-31"
+        ],
+        "hybrid_hit": true
+      },
+      {
+        "qid": "Q3",
+        "old_dense_top3": [
+          "D2-19",
+          "D2-20",
+          "D2-25"
+        ],
+        "old_hit": true,
+        "hybrid_top3": [
+          "D2-25",
+          "D2-26",
+          "D2-19"
+        ],
+        "hybrid_hit": true
+      },
+      {
+        "qid": "Q4",
+        "old_dense_top3": [
+          "D2-26",
+          "D2-25",
+          "D2-19"
+        ],
+        "old_hit": true,
+        "hybrid_top3": [
+          "D2-26",
+          "D2-25",
+          "D2-29"
+        ],
+        "hybrid_hit": true
+      },
+      {
+        "qid": "Q5",
+        "old_dense_top3": [
+          "D3-01",
+          "D3-02",
+          "D3-05"
+        ],
+        "old_hit": true,
+        "hybrid_top3": [
+          "D3-01",
+          "D3-02",
+          "D3-03"
+        ],
+        "hybrid_hit": true
+      },
+      {
+        "qid": "Q6",
+        "old_dense_top3": [
+          "D2-19",
+          "D3-05",
+          "D3-04"
+        ],
+        "old_hit": true,
+        "hybrid_top3": [
+          "D3-05",
+          "D3-04",
+          "D3-02"
+        ],
+        "hybrid_hit": true
+      },
+      {
+        "qid": "Q7",
+        "old_dense_top3": [
+          "D3-04",
+          "D3-05",
+          "D3-01"
+        ],
+        "old_hit": true,
+        "hybrid_top3": [
+          "D3-05",
+          "D3-04",
+          "D3-03"
+        ],
+        "hybrid_hit": null
+      },
+      {
+        "qid": "Q8",
+        "old_dense_top3": [
+          "D3-04",
+          "D3-01",
+          "D3-03"
+        ],
+        "old_hit": null,
+        "hybrid_top3": [
+          "D3-04",
+          "D3-03",
+          "D3-01"
+        ],
+        "hybrid_hit": null
+      }
+    ]
+  },
+  "q2_retest": {
+    "query": "图书馆办公室的联系电话是多少？",
+    "top3": [
+      {
+        "chunk_id": "D1-21",
+        "locator": "第21行（图书馆—办公室）",
+        "cosine_similarity": 0.4881
+      },
+      {
+        "chunk_id": "D1-22",
+        "locator": "第22行（档案馆—办公室）",
+        "cosine_similarity": 0.4652
+      },
+      {
+        "chunk_id": "D1-31",
+        "locator": "第31行（法学院—办公室）",
+        "cosine_similarity": 0.4158
+      }
+    ],
+    "answer": "根据《湖南工商大学二级部门办公室电话》（发布时间：2026-07-09），图书馆办公室的联系电话如下：\n\n**图书馆办公室**：88689117 [D1-21]",
+    "citation_report": {
+      "cited_ids": [
+        "D1-21"
+      ],
+      "matched_ids": [
+        "D1-21"
+      ],
+      "unmatched_ids": [],
+      "status": "引用核验通过"
+    }
+  }
+}
